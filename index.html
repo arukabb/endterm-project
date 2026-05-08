@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SoundWave Studio</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar navbar-expand-lg">
+        <div class="container">
+          <a class="navbar-brand" href="#top">SoundWave Studio</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+            aria-controls="mainNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+              <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+              <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+              <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <section class="hero-section" id="top">
+        <div class="container">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+              <p class="eyebrow">Creative Audio Production</p>
+              <h1>Build your sound with a studio that feels alive.</h1>
+              <p class="hero-text">
+                SoundWave Studio creates music sessions, podcast production, and
+                artist branding for creators who want clean audio and bold visuals.
+              </p>
+              <p class="student-meta">Student: Aruzhan Bekbolat | Group: DJ-2503</p>
+              <div class="hero-actions">
+                <a class="btn btn-brand" href="#contact">Book a Session</a>
+                <button class="btn btn-outline-light" id="open-modal-btn" type="button">
+                  View Offer
+                </button>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <img
+                class="hero-image"
+                src="assets/music.jpg"
+                alt="Studio music atmosphere"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="section-space" id="about">
+        <div class="container">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-5">
+              <img class="feature-image" src="assets/profile.jpg" alt="Studio founder" />
+            </div>
+            <div class="col-lg-7">
+              <p class="section-label">About the Studio</p>
+              <h2>We mix technical quality with an artist-first experience.</h2>
+              <p>
+                This website presents a fictional studio brand that supports new
+                musicians, podcasters, and digital storytellers. The design focuses
+                on clarity, strong typography, and responsive layout across devices.
+              </p>
+              <div class="info-grid">
+                <article class="info-card">
+                  <h3>Professional Setup</h3>
+                  <p>Recording, editing, mixing, and vocal cleanup in one workflow.</p>
+                </article>
+                <article class="info-card">
+                  <h3>Creative Direction</h3>
+                  <p>Brand visuals, launch planning, and content ideas for releases.</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-space section-dark" id="services">
+        <div class="container">
+          <p class="section-label">Services</p>
+          <h2 class="section-title-light">What clients can book</h2>
+          <div class="row g-4">
+            <div class="col-md-4">
+              <article class="service-card">
+                <img src="assets/blogging.jpg" alt="Podcast production" />
+                <h3>Podcast Production</h3>
+                <p>Editing, intro music, leveling, and polished export delivery.</p>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="service-card">
+                <img src="assets/news.webp" alt="Music promotion" />
+                <h3>Artist Promotion</h3>
+                <p>Landing page support, social visuals, and audience-ready content.</p>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="service-card">
+                <img src="assets/music.jpg" alt="Recording session" />
+                <h3>Recording Sessions</h3>
+                <p>Flexible booking options for demos, singles, and acoustic sessions.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-space" id="gallery">
+        <div class="container">
+          <p class="section-label">Studio Gallery</p>
+          <h2>Featured creative spaces</h2>
+          <div class="filter-row">
+            <button class="btn btn-filter active" data-filter="all" type="button">All</button>
+            <button class="btn btn-filter" data-filter="recording" type="button">Recording</button>
+            <button class="btn btn-filter" data-filter="podcast" type="button">Podcast</button>
+            <button class="btn btn-filter" data-filter="promotion" type="button">Promotion</button>
+          </div>
+          <p class="gallery-status" id="gallery-status">Showing all studio spaces.</p>
+          <div class="row g-4 gallery-grid">
+            <div class="col-md-6 col-lg-4 gallery-item" data-category="recording">
+              <article class="gallery-card">
+                <img src="assets/music.jpg" alt="Recording room" />
+                <div class="gallery-copy">
+                  <h3>Live Recording Booth</h3>
+                  <p>Warm lighting and isolated sound for smooth vocal takes.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4 gallery-item" data-category="podcast">
+              <article class="gallery-card">
+                <img src="assets/blogging.jpg" alt="Podcast desk" />
+                <div class="gallery-copy">
+                  <h3>Podcast Corner</h3>
+                  <p>Clear voice capture with simple production support.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4 gallery-item" data-category="promotion">
+              <article class="gallery-card">
+                <img src="assets/news.webp" alt="Promotion wall" />
+                <div class="gallery-copy">
+                  <h3>Campaign Visuals</h3>
+                  <p>Studio branding prepared for online releases and announcements.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4 gallery-item" data-category="recording">
+              <article class="gallery-card">
+                <img src="assets/profile.jpg" alt="Artist session" />
+                <div class="gallery-copy">
+                  <h3>Artist Coaching</h3>
+                  <p>Guided sessions for confident takes and expressive performances.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4 gallery-item" data-category="podcast">
+              <article class="gallery-card">
+                <img src="assets/music.jpg" alt="Audio editing setup" />
+                <div class="gallery-copy">
+                  <h3>Edit and Publish</h3>
+                  <p>From raw conversation to platform-ready episode delivery.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4 gallery-item" data-category="promotion">
+              <article class="gallery-card">
+                <img src="assets/blogging.jpg" alt="Marketing planning desk" />
+                <div class="gallery-copy">
+                  <h3>Launch Planning</h3>
+                  <p>Content ideas and release support for a stronger first impression.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-space section-accent" id="contact">
+        <div class="container">
+          <div class="row g-4 align-items-start">
+            <div class="col-lg-5">
+              <p class="section-label">Contact</p>
+              <h2>Send a booking request</h2>
+              <p>
+                Fill in the form to request a session. We will use this section
+                next for full validation and live user feedback.
+              </p>
+            </div>
+            <div class="col-lg-7">
+              <form id="contact-form" class="contact-form" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="name" class="form-label">Name</label>
+                    <input
+                      class="form-control"
+                      id="name"
+                      name="name"
+                      type="text"
+                      placeholder="Enter your full name"
+                    />
+                    <small class="feedback-message" id="name-feedback"></small>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="email" class="form-label">Email</label>
+                    <input
+                      class="form-control"
+                      id="email"
+                      name="email"
+                      type="email"
+                      placeholder="Enter your email"
+                    />
+                    <small class="feedback-message" id="email-feedback"></small>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="password" class="form-label">Password</label>
+                    <input
+                      class="form-control"
+                      id="password"
+                      name="password"
+                      type="password"
+                      placeholder="Minimum 6 characters"
+                    />
+                    <small class="feedback-message" id="password-feedback"></small>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="confirm-password" class="form-label">Confirm Password</label>
+                    <input
+                      class="form-control"
+                      id="confirm-password"
+                      name="confirm-password"
+                      type="password"
+                      placeholder="Repeat your password"
+                    />
+                    <small class="feedback-message" id="confirm-password-feedback"></small>
+                  </div>
+                  <div class="col-12">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea
+                      class="form-control"
+                      id="message"
+                      name="message"
+                      rows="4"
+                      placeholder="Tell us what kind of session you need"
+                    ></textarea>
+                    <small class="feedback-message" id="message-feedback"></small>
+                  </div>
+                </div>
+                <div class="form-actions">
+                  <button class="btn btn-brand" type="submit">Submit Request</button>
+                  <button class="btn btn-outline-secondary" type="reset">Reset</button>
+                </div>
+                <div id="form-status" class="form-status" aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="custom-modal-backdrop" id="offer-backdrop"></div>
+    <div
+      class="custom-modal"
+      id="offer-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="offer-title"
+      aria-hidden="true"
+      tabindex="-1"
+    >
+      <button class="modal-close-btn" id="close-modal-btn" type="button" aria-label="Close modal">
+        ×
+      </button>
+      <p class="section-label">Special Offer</p>
+      <h2 id="offer-title">Starter Session Package</h2>
+      <p>
+        Book your first session and receive one free short promotional audio edit
+        for social media launch content.
+      </p>
+      <ul class="offer-list">
+        <li>One guided recording session with setup support</li>
+        <li>Basic audio cleanup and balanced final export</li>
+        <li>Short promo teaser for your first online release</li>
+      </ul>
+      <button class="btn btn-brand" id="modal-contact-btn" type="button">Go to Contact Form</button>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>SoundWave Studio. Endterm project by Aruzhan Bekbolat, Group DJ-2503.</p>
+      </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
